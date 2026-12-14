@@ -1,0 +1,21 @@
+# Secrets and local environment
+.env
+.env.*
+!.env.example
+
+# Local virtual environments and caches
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+
+# Generated databases, traces, and reports
+runs/
+*.db
+*.sqlite
+*.sqlite3
+
+# Archives and editor files
+*.zip
+.vscode/
+.idea/
